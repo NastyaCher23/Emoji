@@ -1,0 +1,17 @@
+# Виртуальное окружение
+.venv/
+
+# IDE
+.idea/
+
+# Модель, данные
+emotion_model.h5
+data/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Системные файлы
+.DS_Store
+Thumbs.db
